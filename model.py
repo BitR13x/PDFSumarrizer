@@ -3,7 +3,7 @@ import torch
 from transformers import pipeline
 from dotenv import load_dotenv
 import argparse
-from PyPDF2 import PdfReader
+from pypdf import PdfReader
 import os
 
 load_dotenv()
